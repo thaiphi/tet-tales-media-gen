@@ -1,0 +1,13 @@
+{
+  "marginal_compute_usd": 0.0006652005555555556,
+  "fixed_run_usd": 0.04044343571999984,
+  "projected_compute_usd_per_asset": {
+    "1": 0.041108636275555395,
+    "10": 0.0047095441275555395,
+    "100": 0.001069634912755554,
+    "1000": 0.0007056439912755554
+  },
+  "breakeven_assets": null,
+  "price_per_hour": 0.76,
+  "median_gen_s": 3.15095
+}

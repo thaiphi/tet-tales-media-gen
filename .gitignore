@@ -1,0 +1,12 @@
+# Secrets: Endpoint URL + bearer token live here, never commit
+.env
+*.env
+.env.*
+
+# Local run output (published results are copied in by hand)
+runs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/

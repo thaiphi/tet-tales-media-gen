@@ -1,0 +1,92 @@
+{
+  "status": "ok",
+  "mode": "endpoint",
+  "gpu": "L40S",
+  "region": "eu-north1",
+  "created_at": "2026-12-06T02:02:05-06:00",
+  "price_per_hour": 0.76,
+  "price_source": "Nebius console estimate, preemptible gpu-l40s-a 1gpu-8vcpu-32gb compute, eu-north1, 2026-12-06",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "seed": 7,
+  "size": "1024x1024",
+  "steps": 20,
+  "style": "in the style of the Dong Son bronze drum tympanum engravings of ancient Vietnam: flat side-profile figures wearing tall feathered headdresses, stilt houses with boat-shaped saddle roofs, flying long-beaked Lac birds, a twelve-pointed star sun, borders of concentric circles joined by tangent lines, monochrome black line art on cream background, children's picture book",
+  "negative_prompt": "pagoda, chinese architecture, japanese, curved temple roof, kimono, hanfu, photo, realistic, 3d render, shading, text, watermark, letters, native american, birthday cake, frosting, bow, ribbon, grid layout, panels, comic",
+  "pages": {
+    "01-frame": "a grandmother and a small child sit by a big pot boiling over a wood fire on New Year's Eve, the child listening to a story",
+    "02-challenge": "an old king on a low throne speaks to a row of young princes kneeling before him",
+    "03-rich-princes": "princes sail long boats out to sea and hunters carry game from the forest",
+    "04-lang-lieu": "a lonely young prince sits at the edge of a ripe rice field, thinking",
+    "05-dream": "a glowing divine visitor appears beside a young prince sleeping on a mat at night",
+    "06-rice": "a young prince picks white rice grains one by one from a woven basket",
+    "07-banh-chung": "a young prince kneeling beside a square bundle shaped like a wrapped gift box, wrapped in leaves, tied with four bamboo strings, rice paddies behind him",
+    "08-banh-giay": "a young prince kneeling beside a plate of flat round white mochi discs, pressed thin and flat like large coins",
+    "09-offerings": "a palace courtyard heaped with fish, game and treasures, and one small low table with simple offerings",
+    "10-judgment": "an old king tastes an offering while a young prince kneels and explains, princes watching"
+  },
+  "startup_plus_load_s": 191.57,
+  "latency_s": [
+    7.1034,
+    3.749,
+    3.1189,
+    2.8592,
+    3.1296,
+    2.9656,
+    3.1723,
+    2.8397,
+    3.2,
+    3.2432
+  ],
+  "assets": [
+    {
+      "file": "01-frame.png",
+      "bytes": 1048686,
+      "sha256": "2e0b36b4f5265011fbe65c4fb6239c4b6b73a90b0554477cd35141f7ae644a63"
+    },
+    {
+      "file": "02-challenge.png",
+      "bytes": 1822412,
+      "sha256": "facc2d6bdab1eb974c02aabfb9c8b5576784683b8b6f744d839f084d3e0f4e28"
+    },
+    {
+      "file": "03-rich-princes.png",
+      "bytes": 1214985,
+      "sha256": "80e79f418ecd93a8700afe82bca786cee47c8f01403b9958d394df5caf6f658b"
+    },
+    {
+      "file": "04-lang-lieu.png",
+      "bytes": 1146041,
+      "sha256": "d2be58fd874281bcfedacdbff3e2f499e7c28f48c724fcc815a525434235badb"
+    },
+    {
+      "file": "05-dream.png",
+      "bytes": 1215814,
+      "sha256": "c73736a0393d82d0143725a9e024281d02f23affcd14ef32432e444084b5b4f9"
+    },
+    {
+      "file": "06-rice.png",
+      "bytes": 1126627,
+      "sha256": "ffcd9345d6811aac5f37b64a0128fb336d0df165a3a10f3232211ecbd2b32479"
+    },
+    {
+      "file": "07-banh-chung.png",
+      "bytes": 1310462,
+      "sha256": "9179ce597e5143a99b5ba704342d9cf321fe490f6bc90413b4b286cd0f2915be"
+    },
+    {
+      "file": "08-banh-giay.png",
+      "bytes": 1067365,
+      "sha256": "71dfd7f802dd431803ef4c573da5c1a60438b3b5f191b2e93b038caf070037f0"
+    },
+    {
+      "file": "09-offerings.png",
+      "bytes": 1560805,
+      "sha256": "37184f244d23e808b0882e0b9ec9932ed40b4b04fb8f1c63577fac33817f9c34"
+    },
+    {
+      "file": "10-judgment.png",
+      "bytes": 1467317,
+      "sha256": "2b78291d29fff8cbcc61e460a269f0dbb6585324c6155ab90eceb5c83772d89e"
+    }
+  ]
+}
