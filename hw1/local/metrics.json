@@ -1,0 +1,87 @@
+{
+  "mode": "local",
+  "gpu": "RTX 5070 Ti (local)",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "seed": 7,
+  "size": "1024x1024",
+  "steps": 20,
+  "style": "in the style of the Dong Son bronze drum tympanum engravings of ancient Vietnam: flat side-profile figures wearing tall feathered headdresses, stilt houses with boat-shaped saddle roofs, flying long-beaked Lac birds, a twelve-pointed star sun, borders of concentric circles joined by tangent lines, monochrome black line art on cream background, children's picture book",
+  "negative_prompt": "pagoda, chinese architecture, japanese, curved temple roof, kimono, hanfu, photo, realistic, 3d render, shading, text, watermark, letters, native american, birthday cake, frosting, bow, ribbon, grid layout, panels, comic",
+  "pages": {
+    "01-frame": "a grandmother and a small child sit by a big pot boiling over a wood fire on New Year's Eve, the child listening to a story",
+    "02-challenge": "an old king on a low throne speaks to a row of young princes kneeling before him",
+    "03-rich-princes": "princes sail long boats out to sea and hunters carry game from the forest",
+    "04-lang-lieu": "a lonely young prince sits at the edge of a ripe rice field, thinking",
+    "05-dream": "a glowing divine visitor appears beside a young prince sleeping on a mat at night",
+    "06-rice": "a young prince picks white rice grains one by one from a woven basket",
+    "07-banh-chung": "a young prince kneeling beside a square bundle shaped like a wrapped gift box, wrapped in leaves, tied with four bamboo strings, rice paddies behind him",
+    "08-banh-giay": "a young prince kneeling beside a plate of flat round white mochi discs, pressed thin and flat like large coins",
+    "09-offerings": "a palace courtyard heaped with fish, game and treasures, and one small low table with simple offerings",
+    "10-judgment": "an old king tastes an offering while a young prince kneels and explains, princes watching"
+  },
+  "startup_plus_load_s": 0.03,
+  "latency_s": [
+    4.55,
+    2.4737,
+    2.3771,
+    2.3605,
+    2.3747,
+    2.3649,
+    2.3904,
+    2.3754,
+    2.4196,
+    2.4573
+  ],
+  "assets": [
+    {
+      "file": "01-frame.png",
+      "bytes": 1050807,
+      "sha256": "76296ce2df4a2665dc19c695caf1dce147bea81c752e0543f2717a6ad9355409"
+    },
+    {
+      "file": "02-challenge.png",
+      "bytes": 1829154,
+      "sha256": "2a1998108056d45a3bc174dea57d0b0a0b9c8d792312ecc43db02ddba04b3c73"
+    },
+    {
+      "file": "03-rich-princes.png",
+      "bytes": 1192398,
+      "sha256": "51b9431b7f9b27b1462ace1f6d83449b4556a9df72ba091994b19b9f67360abe"
+    },
+    {
+      "file": "04-lang-lieu.png",
+      "bytes": 1151523,
+      "sha256": "6451ad1fcfa7995f65ae9b1a5bb48b85048a599057d54229fbd87c575ca50e4e"
+    },
+    {
+      "file": "05-dream.png",
+      "bytes": 1228425,
+      "sha256": "3fedbd94caa0c03203c40753890418c7e229f0539963324f9131c166b2149f2c"
+    },
+    {
+      "file": "06-rice.png",
+      "bytes": 1142671,
+      "sha256": "88970de75f32ff1fba8d0eb721fd3df4bffd7dba1d159161bbde000c85482913"
+    },
+    {
+      "file": "07-banh-chung.png",
+      "bytes": 1302277,
+      "sha256": "4d2d994b36df70376dd94eaa3a05448f4464e754fc1a1a52d193e706ca11e5a8"
+    },
+    {
+      "file": "08-banh-giay.png",
+      "bytes": 1059582,
+      "sha256": "64eaddb345e9e9e12920c524972ca1255dd24852fedc041b658dcc563ea2871b"
+    },
+    {
+      "file": "09-offerings.png",
+      "bytes": 1503435,
+      "sha256": "bf4227e09db64aaf9fda4e2b7991043beea01b78abd76738838d9451a2fab3b6"
+    },
+    {
+      "file": "10-judgment.png",
+      "bytes": 1470613,
+      "sha256": "d3397a689f6674cd9522fa055f93de7d98ac56cc994bf9238d98c463ea5c87c7"
+    }
+  ]
+}

@@ -26,6 +26,49 @@ Cost per page as the run grows (fixed startup cost spread over N pages + margina
 
 The fixed cost (startup and load, $0.040) dominates small runs. Past about 100 pages the cost is almost all marginal compute ($0.000665 per page). Full numbers: [metrics.json](metrics.json), [cost.json](cost.json). Pages: [pages/](pages/). (`metrics.json` lists the page files by name and SHA-256; they were moved into `pages/` for this repo.)
 
+## Local GPU vs. cloud GPU
+
+I ran the same script twice: once against a local Sana server on my own **RTX 5070 Ti** (16 GB), as a free dry run, and once on the Nebius **L40S** Endpoint. Prompts, seed (7), steps (20) and size (1024×1024) were the same.
+
+![Each page side by side: local on the left, Endpoint on the right](compare/compare-local-vs-endpoint.png)
+
+| | RTX 5070 Ti (local) | L40S Endpoint |
+|---|---|---|
+| Median per page | 2.38 s | 3.15 s |
+| First page (warm-up) | 4.55 s | 7.10 s |
+| Startup before the first page | none (server already running) | 191.6 s |
+| Cost | free | ~$0.0007/page at N = 1000 |
+
+Both times are wall time per request, measured by `hw1.py` from send to image received. The Endpoint time includes the round trip to eu-north1 and downloading a ~1 MB PNG, so the gap isn't a pure GPU comparison.
+
+### Did the same seed give the same image?
+
+[`compare/compare_metrics.py`](compare/compare_metrics.py) scores each local/Endpoint pair on the full-size grayscale images:
+
+- **Pixel difference**: mean absolute difference, 0 = identical, 255 = opposite.
+- **SSIM** (structural similarity): compares local structure (edges, contrast, texture), 1 = identical.
+- **Baseline**: the same two scores for all 90 pairs of *different* pages, so the numbers have a reference.
+
+| Page | Pixel diff | SSIM |
+|---|---|---|
+| 01-frame | 9.64 | 0.909 |
+| 02-challenge | **32.40** | **0.665** |
+| 03-rich-princes | 10.45 | 0.900 |
+| 04-lang-lieu | 10.82 | 0.886 |
+| 05-dream | 13.69 | 0.851 |
+| 06-rice | 12.96 | 0.876 |
+| 07-banh-chung | 10.59 | 0.908 |
+| 08-banh-giay | 7.48 | 0.923 |
+| 09-offerings | **39.35** | **0.574** |
+| 10-judgment | 13.17 | 0.844 |
+| **Unrelated pages (baseline)** | 67.04 | 0.391 (max 0.586) |
+
+Eight pages are near-identical (SSIM 0.84 to 0.92, far above the 0.39 baseline). The same seed still doesn't give pixel-identical images on different hardware (the two servers may also differ in software versions): small floating-point differences compound over the 20 diffusion steps, and the two busiest scenes drifted the most.
+
+09-offerings scores SSIM 0.574, below the most similar *unrelated* pair (0.586), yet by eye it's the same scene in the same style, rearranged. Pixel and structure metrics measure appearance, not content. Checking that a page shows the right story beat, in the right style, with culturally correct details needs a semantic eval (CLIP similarity, or a vision-language model with a rubric).
+
+Reproduce: `uv run --with pillow --with numpy --with scikit-image python compare/compare_metrics.py`, then `uv run --with pillow python compare/compare_sheet.py`. The local run's own files are in [`local/`](local/).
+
 ## Prompting notes
 
 Image models drift to generic "East Asian" imagery for Vietnamese subjects: Chinese pagodas, kimono, hanfu. They also draw bánh chưng as a birthday cake with a bow. The script fixes the style with one shared Đông Sơn description (feathered headdresses, stilt houses with boat-shaped roofs, Lạc birds, the twelve-pointed star sun, concentric-circle borders) and a negative prompt against those failures. It also describes the cakes by shape: a square bundle tied with four bamboo strings, and flat white discs.

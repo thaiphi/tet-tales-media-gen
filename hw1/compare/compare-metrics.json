@@ -1,0 +1,49 @@
+{
+ "same_page": {
+  "01-frame": {
+   "mad": 9.64,
+   "ssim": 0.909
+  },
+  "02-challenge": {
+   "mad": 32.4,
+   "ssim": 0.665
+  },
+  "03-rich-princes": {
+   "mad": 10.45,
+   "ssim": 0.9
+  },
+  "04-lang-lieu": {
+   "mad": 10.82,
+   "ssim": 0.886
+  },
+  "05-dream": {
+   "mad": 13.69,
+   "ssim": 0.851
+  },
+  "06-rice": {
+   "mad": 12.96,
+   "ssim": 0.876
+  },
+  "07-banh-chung": {
+   "mad": 10.59,
+   "ssim": 0.908
+  },
+  "08-banh-giay": {
+   "mad": 7.48,
+   "ssim": 0.923
+  },
+  "09-offerings": {
+   "mad": 39.35,
+   "ssim": 0.574
+  },
+  "10-judgment": {
+   "mad": 13.17,
+   "ssim": 0.844
+  }
+ },
+ "same_page_median_ssim": 0.881,
+ "baseline_unrelated_pairs": 90,
+ "baseline_mad_mean": 67.04,
+ "baseline_ssim_mean": 0.391,
+ "baseline_ssim_max": 0.586
+}
