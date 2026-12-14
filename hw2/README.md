@@ -13,3 +13,13 @@ Of the Job's 212 s, Sana's load was 52 s and the four images about 8 s; the rest
 The judge (GLM-5.3-Flash on Nebius Token Factory) matched the reference verdict 15 times out of 15. With "readable text or letters" taken out of the brief, it passed the image with a signature in the corner: a judge only checks what the brief says.
 
 `make_notebooks.py` makes these notebooks from the course's, with the homework edits. `gpu_utils.py` has one change: without the `aws` CLI, bucket copies use boto3. Settings go in `.env` (see `.env.example`), never in the repo.
+
+## My own idea: Tết Tales, page 8
+
+[tet-tales-agent.ipynb](tet-tales-agent.ipynb) runs the same loop on my picture book *Bánh Chưng Bánh Giầy*: prince Lang Liêu with a plate of bánh giầy, which must be **flat** white rice discs, in Đông Sơn bronze-drum line art. Keyframes come from Sana on my local GPU (4 images in 9 s, free). The judge is GLM-5.3-Flash with my own brief. The tool code adds the style and negative prompt, so the agent only writes the scene.
+
+![The four options: 0 PASS, 1 to 3 RETRY](tet-tales-options.png)
+
+- **Caught:** the rice mound in option 1, the brown ink in option 2, and the ball on a stick in option 3: none of them is a flat disc.
+- **Missed:** option 0 passed, but its discs have dark centres and don't read as white.
+- **Got wrong:** it called the tall feathered headdress in option 3 Chinese or Japanese clothing. That headdress is the Đông Sơn drum motif, and option 0, which passed, has the same one. A judge only knows the culture the brief explains: the brief should say what Đông Sơn figures wear.
