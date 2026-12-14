@@ -10,3 +10,12 @@ runs/
 __pycache__/
 *.pyc
 .venv/
+
+# Prompt/style experiments: hundreds of MB of test images; only labelled picks go to eval/golden/
+experiments/
+
+# Private homework answers
+hw1/answers.md
+
+hw2/answers.md
+out/
