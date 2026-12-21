@@ -1,0 +1,22 @@
+{
+  "k01": {
+    "label": "g001-050",
+    "sha256": "62fa40d64fafd527da4837829dc461e9f6a33a611920c3aa9be10b7e8cef878d"
+  },
+  "k02": {
+    "label": "g001-050",
+    "sha256": "bc14e6ecbbb3363250fd0ce2e74558e7ff49c570a6245cc69108cee31687b26b"
+  },
+  "k03": {
+    "label": "g001-050",
+    "sha256": "a08fd55beb06d5431e47f71da8686c82a9f0eed2b35da3ec4758b17afb05a674"
+  },
+  "k04": {
+    "label": "g001-050",
+    "sha256": "20a2161b0e6f16887cf96c6c3e7a483ebdbd85af25be94ba780562fcc21f0e33"
+  },
+  "k05": {
+    "label": "g001-050",
+    "sha256": "646fc860b01cd8c064d778b7b12a5011969e27038f0b10a128716068b39366b0"
+  }
+}
